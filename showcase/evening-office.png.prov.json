@@ -1,0 +1,14 @@
+{
+  "view": "office_work_evening r2",
+  "input_sha256": "63393db77b00b612c4d441a75405ef0ddfff25eeb88eaff6f966e28b2cc3e459",
+  "output_sha256": "749160dfe98b09c0ba88dee12cf95e6a5b6e17f8fcb889a8cef9591ddfda3f61",
+  "script_sha256": "76477215b8d65d36a7dae0edc1b36b9eaeda0eae8580f0ecd1eaafc84053b43a",
+  "renderer": "Blender 5.3.0 Cycles CPU 512 spp OIDN, Khronos PBR Neutral, exposure -1.1",
+  "source": "RigSprout design and materials",
+  "environment": "Poly Haven Meadow (CC0)",
+  "rights": "Owner-approved illustration only",
+  "ai_generated": false,
+  "lighting": "illustrative",
+  "source_render_sha256": "21dfedeb39ae96db75eaf2197ee1eb050e7bb5f034dbb5588a6a12323a7f7f6e",
+  "processing": "Removed EXIF, text, offsets and colour identification chunks. Original compressed image stream preserved."
+}
