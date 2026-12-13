@@ -13,4 +13,4 @@ Six small recipes for going from source geometry to a render or a runtime asset.
 
 Use Blender 5.3 in background mode. The atlas uses Python 3.12 with Pillow. Launch from the repository root with trusted local inputs. Use self-contained GLBs and packed Blender files. Keep private files, personal details and credentials out of settings. Review rights before sharing any result.
 
-[Interior gallery](showcase/README.md) · [Licence terms](LICENSE.md)
+[Interior gallery](showcase/README.md) · [Code licence (MIT)](LICENSE) · [Guides (CC BY 4.0) and gallery](LICENSE-docs.md)
